@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giới thiệu Lớp 12A7</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f4f7f6;
+            color: #333;
+        }
+        header, section {
+            background: #fff;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        h1, h2 {
+            color: #0056b3;
+        }
+        .class-photo {
+            display: block;
+            max-width: 100%;
+            height: auto;
+            margin: 15px auto;
+            border-radius: 8px;
+        }
+        .nav-links a {
+            display: inline-block;
+            margin-right: 15px;
+            padding: 8px 12px;
+            background-color: #0056b3;
+            color: white;
+            text-decoration: none;
+            border-radius: 4px;
+        }
+        .nav-links a:hover {
+            background-color: #003d82;
+        }
+        .to-box {
+            border-left: 4px solid #0056b3;
+            padding-left: 15px;
+            margin-bottom: 15px;
+        }
+        iframe {
+            width: 100%;
+            height: 450px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>CHÀO MỪNG ĐẾN VỚI TẬP THỂ LỚP 12A7</h1>
+        <p><strong>Sĩ số lớp:</strong> 47 học sinh (Gồm <strong>25 nam</strong> và <strong>22 nữ</strong>).</p>
+        <p><strong>Khẩu hiệu:</strong> Đoàn kết - Sáng tạo - Quyết thắng!</p>
+        <img src="images/anhtapthelop12a7.png" alt="Ảnh tập thể lớp 12A7" class="class-photo">
+        <p>
+            📅 <strong>Thời khóa biểu:</strong> 
+                <a href="thoikhoabieu.html.html" target="_blank">Xem Thời khóa biểu lớp 12A7</a>
+        </p>
+    </header>
+    <section>
+        <h2>Danh mục giới thiệu</h2>
+        <div class="nav-links">
+            <a href="#gioi-thieu-cac-to">Giới thiệu các tổ</a>
+			<a href="#dangky-clb">Đăng ký CLB</a>
+        </div>
+    </section>
+    <section id="gioi-thieu-cac-to" >
+        <h2>Chi tiết các tổ của lớp 12A7</h2>
+
+        <div class="to-box">
+            <h3>Tổ 1</h3>
+            <p><strong>Tổ trưởng:</strong>Nguyễn Thị Linh</p>
+            <p><strong>Đặc điểm:</strong> Gồm 12 thành viên năng động, luôn dẫn đầu trong các phong trào văn nghệ và học tập của lớp.</p>
+        </div>
+
+        <div class="to-box">
+            <h3>Tổ 2</h3>
+            <p><strong>Tổ trưởng:</strong> Nguyên Hà Vi</p>
+            <p><strong>Đặc điểm:</strong> Gồm 12 thành viên chăm chỉ, đoàn kết, có thế mạnh về các môn Khoa học Tự nhiên.</p>
+        </div>
+
+        <div class="to-box">
+            <h3>Tổ 3</h3>
+            <p><strong>Tổ trưởng:</strong> Nguyễn Kiều Thanh</p>
+            <p><strong>Đặc điểm:</strong> Gồm 12 thành viên nhiệt huyết, là nòng cốt trong các giải đấu thể dục thể thao của trường.</p>
+        </div>
+
+        <div class="to-box">
+            <h3>Tổ 4</h3>
+            <p><strong>Tổ trưởng:</strong> Trương Tuyết Minh</p>
+            <p><strong>Đặc điểm:</strong> Gồm 11 thành viên sáng tạo, phụ trách mảng truyền thông, báo tường và trang trí lớp học.</p>
+        </div>
+    </section>
+    <section id="dangky-clb">
+        <h2>Đăng ký Câu lạc bộ Thể thao lớp 12A7</h2>
+        <p>Các thành viên lớp 12A7 điền thông tin bên dưới để tham gia sinh hoạt thể thao cùng lớp:</p>
+
+        <form onsubmit="alert('Chúc mừng bạn đã đăng ký CLB thành công!'); return false;">
+            <div class="form-group">
+                <label for="hoten">Họ và tên học sinh:</label>
+                <input type="text" id="hoten" name="hoten" placeholder="Nhập họ và tên của bạn..." required>
+            </div>
+
+            <div class="form-group">
+                <label>Giới tính:</label>
+                <input type="radio" id="nam" name="gioitinh" value="Nam" checked>
+                <label for="nam" style="display:inline; font-weight:normal; margin-right:15px;">Nam</label>
+                <input type="radio" id="nu" name="gioitinh" value="Nữ">
+                <label for="nu" style="display:inline; font-weight:normal;">Nữ</label>
+            </div>
+
+            <div class="form-group">
+                <label for="to">Thuộc tổ:</label>
+                <select id="to" name="to">
+                    <option value="to1">Tổ 1</option>
+                    <option value="to2">Tổ 2</option>
+                    <option value="to3">Tổ 3</option>
+                    <option value="to4">Tổ 4</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Chọn Câu lạc bộ muốn tham gia:</label>
+                <input type="checkbox" id="bongda" name="clb" value="Bóng đá">
+                <label for="bongda" style="display:inline; font-weight:normal; margin-right:15px;">Bóng đá</label>
+
+                <input type="checkbox" id="caulong" name="clb" value="Cầu lông">
+                <label for="caulong" style="display:inline; font-weight:normal; margin-right:15px;">Cầu lông</label>
+
+                <input type="checkbox" id="bongchuyen" name="clb" value="Bóng chuyền">
+                <label for="bongchuyen" style="display:inline; font-weight:normal; margin-right:15px;">Bóng chuyền</label>
+
+                <input type="checkbox" id="bongro" name="clb" value="Bóng rổ">
+                <label for="bongro" style="display:inline; font-weight:normal;">Bóng rổ</label>
+            </div>
+
+            <button type="submit" class="btn-submit">Gửi đăng ký</button>
+        </form>
+
+        <p style="margin-top: 20px;">
+        </p>
+    </section>
+</body>
+</html>
